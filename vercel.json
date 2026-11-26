@@ -4,7 +4,7 @@
       "NODE_VERSION": "18"
     }
   },
-  "installCommand": "npm install --include=dev",
-  "buildCommand": "npm run build",
+  "installCommand": "yarn install",
+  "buildCommand": "yarn build",
   "outputDirectory": "dist"
 }
